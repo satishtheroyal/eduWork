@@ -60,3 +60,4 @@ Built by: **Satya Meda** — Assistant Professor & HOD, BVC College of Engineeri
 **Satya Meda**
 - LinkedIn: [satya-meda](https://linkedin.com/in/satya-meda-829463318)
 - Instagram: [@satya.builds.ai](https://instagram.com/satya.builds.ai)
+- - Portfolio: [satya.builds](https://satyabuildsai-portfolio.vercel.app/)
